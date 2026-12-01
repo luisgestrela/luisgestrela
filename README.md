@@ -90,14 +90,6 @@ I'm a developer in the making, passionate about building efficient applications,
 
 <sub>Luis Estrela • Salvador, BA</sub>
 
-<br><br>
-
-**🌐 Read this in other languages**
-
-<a href="README.md"><img src="https://img.shields.io/badge/English-0D0D0D?style=for-the-badge&logoColor=white" alt="English" /></a>
-<a href="README.pt-BR.md"><img src="https://img.shields.io/badge/Português-C8102E?style=for-the-badge" alt="Português" /></a>
-<a href="README.es.md"><img src="https://img.shields.io/badge/Español-0D0D0D?style=for-the-badge" alt="Español" /></a>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C8102E,100:0D0D0D&height=100&section=footer" width="100%" alt="Footer" />
 
 </div>
